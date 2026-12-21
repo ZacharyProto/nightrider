@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
+  "versionCode": 28,
+  "versionName": "3.7",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Smarter parked screen: engine off shows it right away; at red lights and in traffic it waits (1 minute by default, change it in Settings)."
+  "notes": "Settings button now looks like a gear. No more orange box around buttons after tapping them."
 }
