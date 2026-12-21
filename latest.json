@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
+  "versionCode": 16,
+  "versionName": "2.5",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Parked picture can now be picked from a USB stick or Downloads."
+  "notes": "Parked screen: brighter backdrop so the truck stands out in daylight."
 }
