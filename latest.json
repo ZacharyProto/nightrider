@@ -1,1 +1,6 @@
-{"versionCode": 10, "versionName": "1.9", "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk", "notes": "All apps, Settings and Door test now cover the whole screen on the AI box."}
+{
+  "versionCode": 11,
+  "versionName": "2.0",
+  "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
+  "notes": "New parked screen: your truck on a dark showroom background with battery, engine and coolant info. Switches to the map when you drive."
+}
