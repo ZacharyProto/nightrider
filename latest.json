@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
+  "versionCode": 25,
+  "versionName": "3.4",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Where to? on the home screen starts Google Maps navigation, and Nightrider shows the next turn. No map key needed."
+  "notes": "New panels on the right: Gauges, Trip, Check engine codes, Fuel, Weather, Music, Shift, Reminders, Spotlight and Camera. Pick one from the icons on the right edge."
 }
