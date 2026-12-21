@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
+  "versionCode": 22,
+  "versionName": "3.1",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Big redesign: spacing fixed, new music card with visualizer and synced lyrics, full-screen music view, bigger app bar (up to 10 apps)."
+  "notes": "Choose a picture for the left panel, white backgrounds removed automatically, parked screen leaves at 1 mph or when Google Maps is navigating (shows the next turn)."
 }
