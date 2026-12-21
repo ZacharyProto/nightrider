@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "4.1",
+  "versionCode": 31,
+  "versionName": "4.2",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Fixes the coolant (and other readings) flickering to \"--\", and a single missed reading no longer counts as the engine turning off."
+  "notes": "Smoother boot animation: lighter drawing, and app icons now load after the animation (and are remembered) instead of freezing startup. Includes the 4.1 coolant flicker fix."
 }
