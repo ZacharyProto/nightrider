@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Parked picture: fixed the \"incomplete\" error. Choose your picture again after updating."
+  "notes": "Satellite map fix: the screen now loads in a way Google Maps accepts. Shows the reason if the map still fails."
 }
