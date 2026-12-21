@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
+  "versionCode": 21,
+  "versionName": "3.0",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Satellite map fix: the screen now loads in a way Google Maps accepts. Shows the reason if the map still fails."
+  "notes": "Big redesign: spacing fixed, new music card with visualizer and synced lyrics, full-screen music view, bigger app bar (up to 10 apps)."
 }
