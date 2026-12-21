@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "4.3",
+  "versionCode": 33,
+  "versionName": "4.4",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Cleaner Settings: side menu with one section at a time (OBD, Parked screen, Pictures, Music, Location, Updates), picture previews, shorter text."
+  "notes": "CarPlay and Android Auto buttons in the bottom bar. First tap finds the box's CarPlay/Android Auto app (or lets you pick it); hold a button to change it."
 }
