@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
+  "versionCode": 27,
+  "versionName": "3.6",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Choose what the parked screen shows: your truck, any panel, or the normal screen (icons along the top while parked)."
+  "notes": "Smarter parked screen: engine off shows it right away; at red lights and in traffic it waits (1 minute by default, change it in Settings)."
 }
