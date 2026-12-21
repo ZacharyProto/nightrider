@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
+  "versionCode": 18,
+  "versionName": "2.7",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Fixes the parked picture getting cut off."
+  "notes": "Music card (tap the song), bigger icons, and pick your own bottom bar apps in All apps > Edit bottom bar."
 }
