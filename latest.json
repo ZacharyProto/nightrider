@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.1",
+  "versionCode": 23,
+  "versionName": "3.2",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Choose a picture for the left panel, white backgrounds removed automatically, parked screen leaves at 1 mph or when Google Maps is navigating (shows the next turn)."
+  "notes": "Parked screen now fills the whole display. Satellite map works on older web viewers (needs Maps Static API on your key)."
 }
