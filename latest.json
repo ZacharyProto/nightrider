@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
+  "versionCode": 24,
+  "versionName": "3.3",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Parked screen now fills the whole display. Satellite map works on older web viewers (needs Maps Static API on your key)."
+  "notes": "Where to? on the home screen starts Google Maps navigation, and Nightrider shows the next turn. No map key needed."
 }
