@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Music card (tap the song), bigger icons, and pick your own bottom bar apps in All apps > Edit bottom bar."
+  "notes": "Parked picture: fixed the \"incomplete\" error. Choose your picture again after updating."
 }
