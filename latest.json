@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Now playing updates with every song change."
+  "notes": "Parked picture can now be picked from a USB stick or Downloads."
 }
