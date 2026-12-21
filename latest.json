@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "url": "https://raw.githubusercontent.com/ZacharyProto/nightrider/updates/Nightrider.apk",
-  "notes": "Now playing pill for Amazon Music (and other music apps), plus Google satellite map. Set both up in Settings > Music & map."
+  "notes": "Choose your own parked picture in Settings > Updates > Parked picture."
 }
